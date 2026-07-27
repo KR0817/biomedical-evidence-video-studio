@@ -1,0 +1,22 @@
+{
+  "name": "biomedical-evidence-video",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "preview": "remotion render src/index.ts BiomedicalEvidenceVideo outputs/review-preview.mp4 --scale=0.5 --codec=h264 --crf=20",
+    "render": "remotion render src/index.ts BiomedicalEvidenceVideo outputs/final-1080x1920.mp4 --codec=h264 --crf=20",
+    "cover": "remotion still src/index.ts BiomedicalEvidenceCover outputs/cover-1080x1920.png --frame=0"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.499",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "remotion": "4.0.499"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

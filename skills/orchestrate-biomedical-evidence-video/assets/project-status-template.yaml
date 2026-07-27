@@ -1,0 +1,83 @@
+schema_version: 1
+
+project:
+  id: "__PROJECT_ID__"
+  topic: "__TOPIC__"
+  created_at: "__CREATED_AT__"
+  updated_at: "__CREATED_AT__"
+  project_root: "."
+
+workflow:
+  stage: "intake"
+  status: "active"
+  next_action: "Complete the missing intake fields and frame a falsifiable audit question."
+
+intake:
+  audit_question: ""
+  seed_material: []
+  intended_claim: ""
+  audience: ""
+  language: "zh-CN"
+  target_duration_seconds: 90
+  output_format: "vertical-1080x1920"
+
+evidence:
+  pack_directory: "evidence"
+  query_log: ""
+  study_matrix: ""
+  evidence_dossier: ""
+  figure_license_ledger: ""
+  next_searches: ""
+  provisional_claim: ""
+  confidence: "not_assessed"
+  strongest_counterevidence: ""
+  causal_boundary: ""
+
+video:
+  pack_directory: "video"
+  mode: ""
+  project_brief: ""
+  claim_source_map: ""
+  narration_script: ""
+  storyboard: ""
+  formal_voice: ""
+  narration_audio: ""
+  captions: ""
+  remotion_source: ""
+  latest_preview: ""
+  final_video: ""
+
+review:
+  notes_file: ""
+  current_version: 0
+  approved_version: 0
+
+release:
+  cover: ""
+  subtitles_srt: ""
+  publication_copy: ""
+  references: ""
+  figure_credits: ""
+  disclaimer: ""
+  validation_report: ""
+
+approvals:
+  evidence:
+    approved: false
+    version_or_file: ""
+    approved_at: ""
+  script_and_voice:
+    approved: false
+    version_or_file: ""
+    approved_at: ""
+  preview:
+    approved: false
+    version_or_file: ""
+    approved_at: ""
+
+blockers: []
+
+history:
+  - at: "__CREATED_AT__"
+    stage: "intake"
+    event: "Project state initialized."

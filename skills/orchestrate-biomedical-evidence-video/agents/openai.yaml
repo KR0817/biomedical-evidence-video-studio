@@ -1,0 +1,4 @@
+interface:
+  display_name: "生物医学证据视频项目调度"
+  short_description: "以状态机调度文献审计、科学确认、视频制作、修订和发布交付"
+  default_prompt: "Use $orchestrate-biomedical-evidence-video to initialize or resume a cited biomedical explainer video project and identify its next action."

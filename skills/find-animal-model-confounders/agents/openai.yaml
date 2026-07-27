@@ -1,0 +1,6 @@
+interface:
+  display_name: "动物模型文献雷达"
+  short_description: "系统检索动物模型隐藏混杂因素，并生成结构化证据包与研究价值评分"
+  default_prompt: "Use $find-animal-model-confounders to audit hidden confounders in an animal disease model and produce a reproducible evidence dossier."
+policy:
+  allow_implicit_invocation: true

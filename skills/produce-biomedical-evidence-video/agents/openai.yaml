@@ -1,0 +1,6 @@
+interface:
+  display_name: "生物医学证据视频制作"
+  short_description: "把证据包转化为中文医学动画解说、配音、引用素材和完整发布包"
+  default_prompt: "Use $produce-biomedical-evidence-video to turn this evidence dossier into a cited Chinese animated explainer and complete release package."
+policy:
+  allow_implicit_invocation: true
