@@ -14,4 +14,11 @@
 - Main limitation:
 - Recommended action:
 - Evidence-pack path:
+- Generated illustration provider:
+- Generated-asset authority: standing project allowance of 4 submissions, 1 image each
+- Dreamina submissions used / remaining: 0 / 4
+- Explicit Dreamina extension, if any:
+- Dreamina session ID:
+- Generated-asset output directory:
+- Generated-asset ledger:
 - Output directory:

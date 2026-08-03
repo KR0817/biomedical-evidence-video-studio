@@ -1,7 +1,7 @@
 {
   "name": "biomedical-evidence-video-studio",
-  "version": "1.0.0",
-  "description": "Audit animal-model evidence and turn approved biomedical conclusions into cited Chinese explainer videos and complete release packages.",
+  "version": "1.2.0",
+  "description": "Audit biomedical evidence and turn approved conclusions into cited Chinese explainer videos with optional Dreamina conceptual artwork.",
   "author": {
     "name": "glah1"
   },
@@ -11,13 +11,14 @@
     "animal-models",
     "literature-audit",
     "chinese-video",
-    "remotion"
+    "remotion",
+    "dreamina"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "生物医学证据视频工作室",
-    "shortDescription": "从动物模型文献审计到中文证据视频发布的一体化流程",
-    "longDescription": "系统检索动物模型混杂因素，建立可审计证据包，并在三道审批门后完成中文配音、Remotion 动画、逐字字幕、论文图许可、审片修订和完整发布包。",
+    "shortDescription": "从证据审计、即梦概念图到中文视频发布的一体化流程",
+    "longDescription": "系统检索动物模型混杂因素，建立可审计证据包，在证据与审片两道人为审批、脚本配音内部质量门和每项目四次即梦提交额度下，完成中文配音、Remotion 动画、逐字字幕、论文图许可、审片修订和完整发布包。",
     "developerName": "glah1",
     "category": "Productivity",
     "capabilities": [

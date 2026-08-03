@@ -1,6 +1,6 @@
 ---
 name: produce-biomedical-evidence-video
-description: Turn a biomedical evidence dossier, seed paper, or validated research conclusion into a cited Chinese animated explainer video and complete publication package. Use when creating or continuing medical research videos that require scientific claim mapping, a timed narration script, paper-figure licensing, medical illustration, Chinese TTS, Remotion animation, captions, keyframe review, audio and video QA, cover design, platform copy, references, and a medical disclaimer. Supports 60 to 180 second vertical evidence explainers and revision from timestamped review notes.
+description: Turn a biomedical evidence dossier, seed paper, or validated research conclusion into a cited Chinese animated explainer video and complete publication package. Use when creating or continuing medical research videos that require scientific claim mapping, a timed narration script, paper-figure licensing, optional Dreamina CLI conceptual illustration, Chinese TTS, Remotion animation, captions, keyframe review, audio and video QA, cover design, platform copy, references, and a medical disclaimer. Supports 60 to 180 second vertical evidence explainers and revision from timestamped review notes.
 ---
 
 # Produce biomedical evidence video
@@ -34,6 +34,8 @@ For a full pipeline, produce:
 10. cover image
 11. platform copy, references, and disclaimer
 12. external SRT subtitles
+
+When generated illustration is used, also produce `generated-asset-ledger.csv` and versioned prompt or task records that preserve provider, operation, model, real session ID, `submit_id`, actual credit count, authorization mode, allowance submission number, local path, output SHA-256, AI-label inspection, and review decision.
 
 Use `scripts/init_video_pack.py` to create a working pack and Remotion starter.
 
@@ -83,6 +85,8 @@ Use three visual layers:
 Use paper figures as evidence only when the license permits the intended reuse. Preserve authors, year, figure number, and license on screen or in release credits.
 
 Use generated medical imagery only for conceptual illustration. Never present it as histology, experimental evidence, or anatomical ground truth. Prefer code-native charts for numerical findings.
+
+When using the locally authenticated Dreamina CLI, read `references/dreamina-cli.md` and use `scripts/dreamina_adapter.py`. Run its no-cost preflight first and omit `--approve-spend` for the dry-run plan. Each independent video project or video pack has a standing allowance of four point-consuming submissions with one image per submission; the director may add `--approve-spend` without asking while the dry-run reports `default_allowance_eligible: true`. Every actual submission counts regardless of status. Preflight, dry-run, query, and download do not count. If the dry-run reports `extra_approval_required: true`, stop and ask the user before adding `--approve-extra-spend`; never add that flag silently. Never resubmit automatically after failure, and record actual credits rather than claiming a guaranteed pre-submit point cap. Keep generated art in the `Cinema` or clearly conceptual `Canvas` layer; it never satisfies a literature-figure or evidence gate.
 
 ### Gate 4: narration and timeline
 
@@ -174,6 +178,9 @@ Before handoff, confirm:
 - all displayed numbers match the claim-source map;
 - figure credits match the license ledger;
 - generated art is clearly conceptual;
+- every generated asset appears in `generated-asset-ledger.csv` with prompt provenance, real `submit_id`, actual credit count, local path, output SHA-256, AI-label inspection, and review decision;
+- no generated asset is described as literature evidence, histology, patient photography, experimental output, or anatomical ground truth;
+- every point-consuming Dreamina submission records its allowance number and authorization mode; submissions 1 through 4 contain one image each under the standing project allowance, while the fifth or any multi-image submission has a new explicit approval, and failed tasks are not automatically resubmitted;
 - captions match final audio;
 - burned-in speech captions reproduce the approved narration rather than summarizing it;
 - argument labels and scene titles are stored separately from speech captions;
@@ -189,9 +196,12 @@ Before handoff, confirm:
 - `scripts/captions_to_srt.py`: convert caption JSON to SRT.
 - `scripts/validate_caption_sync.py`: reject caption summaries, overlap, excessive cue duration, and transcript drift.
 - `scripts/validate_video.py`: validate streams, dimensions, duration, packets, and optional loudness.
+- `scripts/dreamina_adapter.py`: safely preflight, dry-run, submit, query, download, and audit Dreamina conceptual artwork.
 - `references/pipeline-gates.md`: detailed artifacts and pass conditions.
 - `references/audio-and-timing.md`: TTS, timestamps, and loudness.
 - `references/visual-and-motion.md`: evidence-led scene construction.
 - `references/citations-and-licensing.md`: figure reuse and attribution.
 - `references/release-qa.md`: preview, render, and publication checks.
+- `references/dreamina-cli.md`: Dreamina authorization, spend boundary, prompt contract, session handling, provenance, and biomedical review rules.
+- `assets/generated-asset-ledger-template.csv`: provenance and review ledger for generated conceptual assets.
 - `assets/remotion-template/`: reusable vertical-video starter.

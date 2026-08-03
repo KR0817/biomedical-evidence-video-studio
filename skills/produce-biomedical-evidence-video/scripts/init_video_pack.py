@@ -13,6 +13,7 @@ FILES = {
     "narration-script-template.md": "narration-script.md",
     "storyboard-template.md": "storyboard.md",
     "claim-source-map-template.csv": "claim-source-map.csv",
+    "generated-asset-ledger-template.csv": "generated-asset-ledger.csv",
     "captions-template.json": "captions.json",
     "review-notes-template.md": "review-notes.md",
     "release-copy-template.md": "release-copy.md",

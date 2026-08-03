@@ -47,6 +47,24 @@ video:
   latest_preview: ""
   final_video: ""
 
+asset_generation:
+  provider: "dreamina"
+  enabled: false
+  preflight_report: ""
+  authority: "standing_project_allowance"
+  authority_scope: "4 point-consuming submissions per video project or video pack; 1 image per submission"
+  submission_allowance: 4
+  submissions_used: 0
+  submissions_remaining: 4
+  next_submission_requires_approval: false
+  approved_max_images: 1
+  explicit_extension: ""
+  generated_asset_ledger: ""
+  task_records: []
+  latest_submit_id: ""
+  actual_credit_count: 0
+  review_status: "not_started"
+
 review:
   notes_file: ""
   current_version: 0
